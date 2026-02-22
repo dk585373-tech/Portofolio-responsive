@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <nav>
+        <a href="#About">About</a>
+        <a href="#Skill">Skills</a>
+        <a href="#Project">Projects</a>
+        <a href="#Contact">Contact</a>
+    </nav>
+
+    <h1>Dineshkumar</h1>
+    <h2>Full Stack Developer</h2>
+    <hr>
+</header>
+
+<img width="250" height="300"
+     src="https://i.pinimg.com/1200x/57/be/84/57be849433fc4628a2b82122fd2284d8.jpg"
+     alt="Dineshkumar">
+
+<main>
+
+<section id="About">
+    <h2>About Me</h2>
+    <p>
+        I am <strong>Dineshkumar</strong>, a <strong>DEEE</strong> graduate with a strong
+        interest in web development and teaching. I have hands-on knowledge of HTML, CSS,
+        and basic web technologies. I enjoy creating clean, structured, and user-friendly
+        web pages. I am a quick learner, dedicated, and committed to continuous improvement,
+        seeking opportunities to grow professionally.
+    </p>
+    <hr>
+</section>
+
+<section id="Skill">
+    <h2>Technical Skills</h2>
+    <ul>
+        <li>HTML5</li>
+        <li>CSS3</li>
+        <li>Basic JavaScript</li>
+        <li>Computer Fundamentals</li>
+        <li>MS Office</li>
+        <li>Excel</li>
+        <li>Type Writing</li>
+    </ul>
+    <hr>
+</section>
+
+<section id="Project">
+    <h2>Projects</h2>
+    <ol>
+        <li><strong>Personal Portfolio Website</strong></li>
+        <li><strong>Contact Form with Validation</strong></li>
+        <li><strong>Portfolio Using CSS3</strong></li>
+    </ol>
+    <hr>
+</section>
+
+<section id="Strengths">
+    <h2>Strengths</h2>
+    <ul>
+        <li>Hardworking and self-motivated</li>
+        <li>Strong willingness to learn</li>
+        <li>Positive attitude</li>
+    </ul>
+    <hr>
+</section>
+
+<section id="Objective">
+    <h2>Career Objective</h2>
+    <p>
+        To secure a challenging position where I can utilize my technical knowledge and
+        teaching skills to contribute to organizational growth while continuously learning
+        and improving my professional abilities.
+    </p>
+    <hr>
+</section>
+
+<section id="Contact">
+    <h2>Contact</h2>
+
+    <form>
+        <label for="name">Full Name</label><br>
+        <input id="name" type="text" placeholder="Enter your name" required minlength="3"><br><br>
+
+        <label for="phone">Phone Number</label><br>
+        <input id="phone" type="tel" placeholder="10-digit phone number"
+               required pattern="[0-9]{10}"><br><br>
+
+        <label for="email">Email Address</label><br>
+        <input id="email" type="email" placeholder="Enter email" required><br><br>
+
+        <label for="city">City</label><br>
+        <select id="city" required>
+            <option value="">Select your city</option>
+            <option>Vellore</option>
+            <option>Chennai</option>
+            <option>Bangalore</option>
+        </select><br><br>
+
+        <label for="message">Message</label><br>
+        <textarea id="message" rows="4" placeholder="Type your message"
+                  required minlength="10"></textarea><br><br>
+
+        <button type="submit">Send Message</button>
+    </form>
+</section>
+
+</main>
+
+<footer>
+    2026 &copy; Dineshkumar
+</footer>
+
+</body>
+</html>
